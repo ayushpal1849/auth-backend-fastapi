@@ -3,7 +3,7 @@
 ![Python](https://img.shields.io/badge/Python-3.8%2B-blue?style=for-the-badge&logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-0.68%2B-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-1.4%2B-red?style=for-the-badge&logo=sqlalchemy&logoColor=white)
-![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)
+
 
 A robust, high-performance authentication backend API built with **FastAPI** and **SQLAlchemy**. This project provides a solid foundation for user management, secure authentication, and administrative controls.
 
@@ -48,7 +48,7 @@ Follow these steps to set up the project locally.
 
 1.  **Clone the repository**
     ```bash
-    git clone https://github.com/yourusername/auth-backend-fastapi.git
+    git clone https://github.com/ayushpal1849/auth-backend-fastapi.git
     cd auth-backend-fastapi
     ```
 
